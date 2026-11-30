@@ -6,8 +6,8 @@
   "por_persona_max": 450000,
   "priorizar_rango": true
  },
- "generado": "2026-11-30T15:57:21+00:00",
- "generado_chile": "30-11-2026 12:57",
+ "generado": "2026-11-30T18:58:51+00:00",
+ "generado_chile": "30-11-2026 15:58",
  "estado": {
   "errores": [],
   "busquedas_usadas": 3,
@@ -18,7 +18,7 @@
  "usd_clp": null,
  "usd_fecha": null,
  "usd_fuente": "no disponible",
- "busquedas_restantes_cuenta": 68,
+ "busquedas_restantes_cuenta": 65,
  "inicio_black_friday": "2026-11-27",
  "destinos": [
   {
