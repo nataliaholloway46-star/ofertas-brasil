@@ -6,19 +6,24 @@
   "por_persona_max": 450000,
   "priorizar_rango": true
  },
- "generado": "2026-12-01T11:15:46+00:00",
- "generado_chile": "01-12-2026 08:15",
+ "generado": "2026-12-01T13:58:44+00:00",
+ "generado_chile": "01-12-2026 10:58",
  "estado": {
   "errores": [],
-  "busquedas_usadas": 3,
+  "busquedas_usadas": 1,
   "modo": "intensivo",
   "gmail": "Gmail no configurado",
-  "envios": []
+  "envios": [
+   {
+    "telegram": "ok",
+    "email": "Email no configurado"
+   }
+  ]
  },
- "usd_clp": 1034.97,
- "usd_fecha": "2026-12-01",
- "usd_fuente": "mindicador.cl (dólar observado)",
- "busquedas_restantes_cuenta": 48,
+ "usd_clp": null,
+ "usd_fecha": null,
+ "usd_fuente": "no disponible",
+ "busquedas_restantes_cuenta": 45,
  "inicio_black_friday": "2026-11-27",
  "destinos": [
   {
@@ -4463,7 +4468,7 @@
    ],
    [
     "2026-12-01",
-    599624.0
+    557932.0
    ]
   ],
   "BUZ": [
@@ -4899,6 +4904,6 @@
    ]
   ]
  },
- "total_vuelos_guardados": 400,
+ "total_vuelos_guardados": 410,
  "total_hoteles_guardados": 257
 }
