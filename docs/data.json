@@ -6,14 +6,19 @@
   "por_persona_max": 450000,
   "priorizar_rango": true
  },
- "generado": "2026-12-12T10:14:59+00:00",
- "generado_chile": "12-12-2026 07:14",
+ "generado": "2026-12-12T13:04:35+00:00",
+ "generado_chile": "12-12-2026 10:04",
  "estado": {
   "errores": [],
   "busquedas_usadas": 0,
   "modo": "normal",
   "gmail": "Gmail no configurado",
-  "envios": []
+  "envios": [
+   {
+    "telegram": "ok",
+    "email": "Email no configurado"
+   }
+  ]
  },
  "usd_clp": 1029.09,
  "usd_fecha": "2026-12-11",
