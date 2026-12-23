@@ -6,8 +6,8 @@
   "por_persona_max": 450000,
   "priorizar_rango": true
  },
- "generado": "2026-12-23T18:56:19+00:00",
- "generado_chile": "23-12-2026 15:56",
+ "generado": "2026-12-23T20:29:00+00:00",
+ "generado_chile": "23-12-2026 17:29",
  "estado": {
   "errores": [],
   "busquedas_usadas": 6,
@@ -18,7 +18,7 @@
  "usd_clp": null,
  "usd_fecha": null,
  "usd_fuente": "no disponible",
- "busquedas_restantes_cuenta": 230,
+ "busquedas_restantes_cuenta": 226,
  "inicio_black_friday": "2026-11-27",
  "destinos": [
   {
@@ -212,7 +212,7 @@
    "verificado": false,
    "referencia_pp": 450000,
    "iguala_paquete": true,
-   "verificacion": "vuelo: 0 vendedores confirman precio (±5%); hotel: 3 de 3 agencias con precio ±5%"
+   "verificacion": "vuelo: 0 vendedores confirman precio (±5%); hotel: 3 de 4 agencias con precio ±5%"
   },
   {
    "destino": "FLN",
