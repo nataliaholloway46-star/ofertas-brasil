@@ -6,23 +6,18 @@
   "por_persona_max": 450000,
   "priorizar_rango": true
  },
- "generado": "2026-12-29T16:59:29+00:00",
- "generado_chile": "29-12-2026 13:59",
+ "generado": "2026-12-29T19:52:07+00:00",
+ "generado_chile": "29-12-2026 16:52",
  "estado": {
   "errores": [],
   "busquedas_usadas": 0,
   "modo": "normal",
   "gmail": "Gmail no configurado",
-  "envios": [
-   {
-    "telegram": "ok",
-    "email": "Email no configurado"
-   }
-  ]
+  "envios": []
  },
- "usd_clp": 1019.27,
- "usd_fecha": "2026-12-29",
- "usd_fuente": "mindicador.cl (dólar observado)",
+ "usd_clp": null,
+ "usd_fecha": null,
+ "usd_fuente": "no disponible",
  "busquedas_restantes_cuenta": 164,
  "inicio_black_friday": "2026-11-27",
  "destinos": [
